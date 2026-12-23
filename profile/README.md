@@ -1,4 +1,4 @@
-<h1 align="center">Skippy</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="skippy-terminal-dark.png"><img src="skippy-terminal-light.png" width="600" alt="Skippy"></picture></h1>
 
 <h3 align="center">Identity for AI agents and humans</h3>
 
