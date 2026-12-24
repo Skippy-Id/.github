@@ -1,4 +1,11 @@
-<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="skippy-terminal-dark.png"><img src="skippy-terminal-light.png" width="600" alt="Skippy"></picture></h1>
+<p align="center"><img src="skippy-banner.png" width="1000" alt="Skippy"></p>
+
+<p align="center">
+<a href="https://skippy.id/contact"><img src="https://img.shields.io/badge/agent_identity-preview-6A3D84" alt="Agent identity: preview"></a>
+<a href="#standards"><img src="https://img.shields.io/badge/KYA--OS-1.0-6A3D84" alt="KYA-OS 1.0"></a>
+<a href="#standards"><img src="https://img.shields.io/badge/OpenID4VC-supported-6A3D84" alt="OpenID4VC supported"></a>
+<a href="https://www.npmjs.com/package/@skippy-id/sdk"><img src="https://img.shields.io/npm/v/%40skippy-id%2Fsdk?label=SDK" alt="SDK version on npm"></a>
+</p>
 
 <h3 align="center">Identity for AI agents and humans</h3>
 
